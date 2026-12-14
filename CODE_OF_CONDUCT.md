@@ -41,7 +41,7 @@ with the project.
 ## Enforcement
 
 Instances of unacceptable behavior may be reported to the project maintainers through
-[GitHub private vulnerability reporting](https://github.com/appKODE/karandash/security/advisories/new)
+[GitHub private vulnerability reporting](https://github.com/rinekri/karandash/security/advisories/new)
 or, for non-sensitive matters, by opening an issue.
 All complaints will be reviewed and investigated promptly and fairly.
 

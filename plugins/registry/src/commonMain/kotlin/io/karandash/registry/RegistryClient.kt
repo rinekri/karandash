@@ -30,7 +30,7 @@ import kotlin.time.Clock
  * Default registry: `tools/registry/registry.json` of the karandash repository, served raw from GitHub `main`.
  * Override per project with `plugins.registry-url`.
  */
-const val REGISTRY_URL = "https://raw.githubusercontent.com/appKODE/karandash/main/tools/registry/registry.json"
+const val REGISTRY_URL = "https://raw.githubusercontent.com/rinekri/karandash/main/tools/registry/registry.json"
 
 /**
  * Cache duration in milliseconds (24 hours).

@@ -119,7 +119,7 @@ Examples:
 - `custom-lint-rules`
 - `security-scanner`
 
-Check for existing IDs in the [registry.json](https://github.com/appKODE/karandash/blob/main/tools/registry/registry.json).
+Check for existing IDs in the [registry.json](https://github.com/rinekri/karandash/blob/main/tools/registry/registry.json).
 
 ### 5. Create a Manifest (JVM Plugins)
 
@@ -143,7 +143,7 @@ jar {
 
 ## Publishing to Maven Central (JVM Plugins)
 
-Make your plugin available as a regular Maven dependency. The Karandash SDK (`ru.kode.karandash:sdk`) is
+Make your plugin available as a regular Maven dependency. The Karandash SDK (`com.rinekri.karandash:sdk`) is
 published the same way, with the [vanniktech maven-publish plugin](https://vanniktech.github.io/gradle-maven-publish-plugin/)
 and the [Central Portal](https://central.sonatype.com).
 
@@ -240,7 +240,7 @@ shasum -a 256 my-plugin.jar
 
 ### Step 2: Create Pull Request
 
-1. Fork [appKODE/karandash](https://github.com/appKODE/karandash)
+1. Fork [rinekri/karandash](https://github.com/rinekri/karandash)
 2. Edit `tools/registry/registry.json`
 3. Add your plugin entry to the `plugins` array
 

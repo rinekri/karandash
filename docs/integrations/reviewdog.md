@@ -43,7 +43,7 @@ All findings wrapped in a diagnostic result object:
 {
   "source": {
     "name": "karandash",
-    "url": "https://github.com/appKODE/karandash"
+    "url": "https://github.com/rinekri/karandash"
   },
   "diagnostics": [
     {
@@ -218,7 +218,7 @@ jobs:
 
       - name: Download Karandash
         run: |
-          wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+          wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
 
       - name: Run Karandash with reviewdog
         env:
@@ -268,7 +268,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Karandash validation
-        uses: appKODE/karandash@v1.0.1
+        uses: rinekri/karandash@v1.0.2
         with:
           reviewdog: 'pr-review'
 ```
@@ -333,7 +333,7 @@ jobs:
 
       - name: Download Karandash
         run: |
-          wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+          wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
 
       # File-level issues go to PR review
       - name: Run Karandash (file-based rules) with reviewdog
@@ -381,7 +381,7 @@ karandash-reviewdog:
 
   before_script:
     # Download karandash
-    - wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+    - wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
     # Download reviewdog
     - curl -sfL https://raw.githubusercontent.com/reviewdog/reviewdog/master/install.sh | sh -s
 
@@ -452,7 +452,7 @@ karandash-reviewdog:
     # Download karandash
     - |
       if [ ! -f karandash.jar ]; then
-        wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+        wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
       fi
     # Download reviewdog
     - |
@@ -623,7 +623,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - run: wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+      - run: wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
 
       - name: Code review validation
         env:

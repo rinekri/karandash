@@ -364,7 +364,7 @@ class PluginTemplateGeneratorTest {
         val projectDir = generator.generateProject("pinned", ModuleType.RULE, config, tempDir).getOrThrow()
 
         val build = TestFileHelpers.readFile(Path(projectDir, "build.gradle.kts"))
-        assertTrue(build.contains("ru.kode.karandash:sdk:${Version.VERSION}"), build)
+        assertTrue(build.contains("com.rinekri.karandash:sdk:${Version.VERSION}"), build)
         assertTrue(Regex("""kotlin\("multiplatform"\) version "\d+\.\d+\.\d+"""").containsMatchIn(build), build)
         for (file in listOf("build.gradle.kts", "README.md", "src/commonMain/kotlin/io/example/pinned/PinnedRuleModule.kt")) {
             assertFalse(TestFileHelpers.readFile(Path(projectDir, file)).contains("{{"), "$file has an unsubstituted placeholder")

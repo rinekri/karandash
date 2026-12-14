@@ -295,7 +295,7 @@ phases:
     runtime-versions:
       java: corretto17
     commands:
-      - wget -q https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+      - wget -q https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
 
   build:
     commands:
@@ -540,7 +540,7 @@ phases:
     runtime-versions:
       java: corretto17
     commands:
-      - wget -q https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+      - wget -q https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
 
   build:
     commands:

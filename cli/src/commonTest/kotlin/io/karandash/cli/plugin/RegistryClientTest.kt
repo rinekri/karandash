@@ -198,7 +198,7 @@ class RegistryClientTest {
                     url = "https://example.com/jira-plugin.jar",
                     checksum = "sha256:0000000000000000000000000000000000000000000000000000000000000000",
                     minHostVersion = "0.1.0",
-                    repository = "https://github.com/appKODE/karandash",
+                    repository = "https://github.com/rinekri/karandash",
                     documentation = "https://karandash.io/plugins/jira/"
                 ),
                 PluginRegistryEntry(
@@ -212,7 +212,7 @@ class RegistryClientTest {
                     url = "https://example.com/slack-plugin.jar",
                     checksum = "sha256:0000000000000000000000000000000000000000000000000000000000000000",
                     minHostVersion = "0.1.0",
-                    repository = "https://github.com/appKODE/karandash",
+                    repository = "https://github.com/rinekri/karandash",
                     documentation = "https://karandash.io/plugins/slack/"
                 )
             )

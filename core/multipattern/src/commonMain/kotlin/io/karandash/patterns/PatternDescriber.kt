@@ -3,12 +3,12 @@ package io.karandash.patterns
 import io.karandash.helpers.PatternPrefixes
 import io.karandash.helpers.RegexHelper
 import kotlinx.serialization.Serializable
-import ru.kode.pomskykt.Expr
-import ru.kode.pomskykt.analysis.TestGenerator
-import ru.kode.pomskykt.analysis.TestGeneratorOptions
-import ru.kode.pomskykt.decompiler.Decompiler
-import ru.kode.pomskykt.options.CompileOptions
-import ru.kode.pomskykt.options.RegexFlavor
+import com.rinekri.pomskykt.Expr
+import com.rinekri.pomskykt.analysis.TestGenerator
+import com.rinekri.pomskykt.analysis.TestGeneratorOptions
+import com.rinekri.pomskykt.decompiler.Decompiler
+import com.rinekri.pomskykt.options.CompileOptions
+import com.rinekri.pomskykt.options.RegexFlavor
 
 /**
  * Matching and non-matching sample strings generated from a pattern.

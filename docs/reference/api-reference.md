@@ -9,7 +9,7 @@ Complete reference for the Karandash Plugin SDK interfaces and types. Use these 
 ```kotlin
 // build.gradle.kts
 dependencies {
-    implementation("ru.kode.karandash:sdk:<version>")
+    implementation("com.rinekri.karandash:sdk:<version>")
 }
 ```
 

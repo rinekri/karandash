@@ -14,7 +14,7 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 /** Project URL reported as the reviewdog `source.url` and the SARIF `informationUri`. */
-const val PROJECT_URL: String = "https://github.com/appKODE/karandash"
+const val PROJECT_URL: String = "https://github.com/rinekri/karandash"
 
 /** Config of the `rdjson` and `rdjsonl` formats: the fix-hint [language] the pipeline takes from `report.language`. */
 @Serializable

@@ -9,7 +9,7 @@ jobs:
       - run:
           name: Download Karandash
           command: |
-            wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+            wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
       - run:
           name: Run Validation
           command: |

@@ -13,7 +13,7 @@ If you discover a security vulnerability in Karandash, please report it responsi
 ### How to Report
 
 1. **Do not** open a public issue for security vulnerabilities
-2. Use [GitHub private vulnerability reporting](https://github.com/appKODE/karandash/security/advisories/new) to send the details of the vulnerability to the maintainers
+2. Use [GitHub private vulnerability reporting](https://github.com/rinekri/karandash/security/advisories/new) to send the details of the vulnerability to the maintainers
 3. Include:
    - Description of the vulnerability
    - Steps to reproduce

@@ -6,19 +6,19 @@ import io.karandash.models.finding.Mismatch
 import io.karandash.models.finding.codeSpan
 import io.karandash.models.support.WellKnownMetadataKeys
 import kotlinx.serialization.Serializable
-import ru.kode.pomskykt.Expr
-import ru.kode.pomskykt.analysis.MatchDiagnoser
-import ru.kode.pomskykt.analysis.MatchDiagnosis
-import ru.kode.pomskykt.analysis.RailroadDiagram
-import ru.kode.pomskykt.analysis.TestGenerator
-import ru.kode.pomskykt.analysis.TestGeneratorOptions
-import ru.kode.pomskykt.decompiler.Decompiler
-import ru.kode.pomskykt.decompiler.ExplainLocale
-import ru.kode.pomskykt.format.PomskyFormatter
-import ru.kode.pomskykt.options.CompileOptions
-import ru.kode.pomskykt.options.RegexFlavor
-import ru.kode.pomskykt.syntax.exprs.TestCase
-import ru.kode.pomskykt.regex.Regex as PomskyIr
+import com.rinekri.pomskykt.Expr
+import com.rinekri.pomskykt.analysis.MatchDiagnoser
+import com.rinekri.pomskykt.analysis.MatchDiagnosis
+import com.rinekri.pomskykt.analysis.RailroadDiagram
+import com.rinekri.pomskykt.analysis.TestGenerator
+import com.rinekri.pomskykt.analysis.TestGeneratorOptions
+import com.rinekri.pomskykt.decompiler.Decompiler
+import com.rinekri.pomskykt.decompiler.ExplainLocale
+import com.rinekri.pomskykt.format.PomskyFormatter
+import com.rinekri.pomskykt.options.CompileOptions
+import com.rinekri.pomskykt.options.RegexFlavor
+import com.rinekri.pomskykt.syntax.exprs.TestCase
+import com.rinekri.pomskykt.regex.Regex as PomskyIr
 
 /**
  * How to fix a value that does not match a format pattern: the hint text a rule puts in a finding's

@@ -75,7 +75,7 @@ The registry is a JSON file (`registry.json`) with the following structure:
    Create a JSON object following the registry format above.
 
 4. **Submit Pull Request**
-   - Open a pull request against the [karandash repository](https://github.com/appKODE/karandash)
+   - Open a pull request against the [karandash repository](https://github.com/rinekri/karandash)
    - Edit `tools/registry/registry.json` (served raw from `main` as the default registry)
    - Add your plugin entry to the `plugins` array
    - Update the `lastUpdated` timestamp
@@ -204,7 +204,7 @@ The following plugins are officially maintained by the Karandash team:
 - **Documentation**: https://appkode.github.io/karandash/
 - **Plugin Development Guide**: https://appkode.github.io/karandash/plugins/creating-plugins/
 - **Discord Community**: https://discord.gg/karandash
-- **Issue Tracker**: https://github.com/appKODE/karandash/issues
+- **Issue Tracker**: https://github.com/rinekri/karandash/issues
 
 ## License
 

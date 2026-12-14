@@ -13,11 +13,11 @@ A self-contained executable compiled with Kotlin/Native. No Java runtime require
 
 ```bash
 # macOS ARM64
-curl -L https://github.com/appKODE/karandash/releases/latest/download/karandash-macos-arm64 \
+curl -L https://github.com/rinekri/karandash/releases/latest/download/karandash-macos-arm64 \
   -o karandash && chmod +x karandash
 ```
 
-See [native-binary.md](native-binary.md) for full download and build instructions. Each release also ships `SHA256SUMS` for verifying downloads, and Docker Hub carries the same binary as `rinekri/karandash:v1.0.1` (`-jvm` for the fat JAR).
+See [native-binary.md](native-binary.md) for full download and build instructions. Each release also ships `SHA256SUMS` for verifying downloads, and Docker Hub carries the same binary as `rinekri/karandash:v1.0.2` (`-jvm` for the fat JAR).
 
 ## JVM Fat JAR (secondary)
 

@@ -167,13 +167,13 @@ This enables automatic discovery when the JAR is placed in the plugins directory
 
 ### 3. Dependencies
 
-The plugin compiles against the real plugin SDK (`ru.kode.karandash:sdk`). Inside this repository,
+The plugin compiles against the real plugin SDK (`com.rinekri.karandash:sdk`). Inside this repository,
 `settings.gradle.kts` substitutes it with the `:plugins:sdk` project via a composite build.
 The host provides the SDK at runtime, so it is `compileOnly` and not bundled into the JAR:
 
 ```kotlin
 dependencies {
-    compileOnly("ru.kode.karandash:sdk")
+    compileOnly("com.rinekri.karandash:sdk")
 }
 ```
 
@@ -297,7 +297,7 @@ Finding(
 
 ## Troubleshooting
 
-**Build fails with "Could not resolve ru.kode.karandash:sdk":**
+**Build fails with "Could not resolve com.rinekri.karandash:sdk":**
 - Inside the repository, keep the `includeBuild("../../..")` block in `settings.gradle.kts`
 - Outside it, remove that block and depend on a published SDK version instead
 

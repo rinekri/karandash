@@ -186,7 +186,7 @@ jobs:
 #       {
 #         "source": {
 #           "name": "karandash",
-#           "url": "https://github.com/appKODE/karandash"
+#           "url": "https://github.com/rinekri/karandash"
 #         },
 #         "diagnostics": [
 #           {"message":"Title too short",...},

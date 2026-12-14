@@ -1,9 +1,9 @@
 package io.karandash.patterns
 
-import ru.kode.pomskykt.Expr
-import ru.kode.pomskykt.diagnose.Severity
-import ru.kode.pomskykt.options.CompileOptions
-import ru.kode.pomskykt.options.RegexFlavor
+import com.rinekri.pomskykt.Expr
+import com.rinekri.pomskykt.diagnose.Severity
+import com.rinekri.pomskykt.options.CompileOptions
+import com.rinekri.pomskykt.options.RegexFlavor
 
 /**
  * Pomsky compiler backed by the `pomsky-kt` KMP library.
