@@ -830,7 +830,7 @@ Adds OrderService.cancel.
 
 <sub>karandash 1.0.2 · React 👎 on a finding to mark it as a false positive. · updated 2026-10-30 15:40 UTC</sub>
 
-<!-- karandash-state verdict=fail findings=e770c26552ba9eb3 body=7c554f5df239edf3 -->
+<!-- karandash-state verdict=fail findings=e770c26552ba9eb3 body=bde2a958ebc0e8a4 -->
 ~~~~~
 
 ## Note: src/main/kotlin/orders/OrderService.kt:13

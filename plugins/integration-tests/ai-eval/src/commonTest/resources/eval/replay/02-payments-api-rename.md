@@ -481,5 +481,5 @@ Renames PaymentsApi.charge to createCharge and fixes amount rounding.
 
 <sub>karandash 1.0.2 · React 👎 on a finding to mark it as a false positive. · updated 2026-10-30 15:40 UTC</sub>
 
-<!-- karandash-state verdict=pass findings=d808fb6d2f71c843 body=ef6aa34ab1453146 -->
+<!-- karandash-state verdict=pass findings=d808fb6d2f71c843 body=993617f91b57e521 -->
 ~~~~~

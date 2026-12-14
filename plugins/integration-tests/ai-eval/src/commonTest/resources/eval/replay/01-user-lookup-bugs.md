@@ -1387,7 +1387,7 @@ Adds findByName and displayName to UserRepository.
 
 <sub>karandash 1.0.2 · React 👎 on a finding to mark it as a false positive. · updated 2026-10-30 15:40 UTC</sub>
 
-<!-- karandash-state verdict=fail findings=b6703c475720f7ff body=1dd3626e891a06c9 -->
+<!-- karandash-state verdict=fail findings=b6703c475720f7ff body=b4851aa1501f65ae -->
 ~~~~~
 
 ## Note: src/main/kotlin/users/UserRepository.kt:13

@@ -793,7 +793,7 @@ Adds the payment gateway configuration object.
 
 <sub>karandash 1.0.2 · React 👎 on a finding to mark it as a false positive. · updated 2026-10-30 15:40 UTC</sub>
 
-<!-- karandash-state verdict=fail findings=26034eea60267b72 body=6f6ae66f3902c595 -->
+<!-- karandash-state verdict=fail findings=26034eea60267b72 body=f86f01b43d0138da -->
 ~~~~~
 
 ## Note: src/main/kotlin/payments/GatewayConfig.kt:6
