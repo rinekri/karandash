@@ -20,7 +20,7 @@ All plugin types implement interfaces from `io.karandash.sdk`. Add the SDK as a 
 ```kotlin
 // build.gradle.kts
 dependencies {
-    implementation("ru.kode.karandash:sdk:VERSION")
+    implementation("com.rinekri.karandash:sdk:VERSION")
 }
 ```
 
@@ -222,7 +222,7 @@ plugins {
 }
 
 dependencies {
-    compileOnly("ru.kode.karandash:sdk:VERSION")
+    compileOnly("com.rinekri.karandash:sdk:VERSION")
 }
 
 tasks.shadowJar {

@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Downloads karandash.jar from the GitHub release of appKODE/karandash and checks it against the release SHA256SUMS.
+# Downloads karandash.jar from the GitHub release of rinekri/karandash and checks it against the release SHA256SUMS.
 # Env: INPUT_VERSION ("latest" or a tag like v1.46.0), GITHUB_TOKEN (optional, raises the API rate limit when resolving
 #      "latest"), KARANDASH_RELEASE_BASE (override of the release download base, used by the smoke test),
 #      KARANDASH_RELEASE_API (override of the repository API base), GITHUB_OUTPUT.
 set -euo pipefail
-API="${KARANDASH_RELEASE_API:-https://api.github.com/repos/appKODE/karandash}"
-BASE="${KARANDASH_RELEASE_BASE:-https://github.com/appKODE/karandash/releases/download}"
+API="${KARANDASH_RELEASE_API:-https://api.github.com/repos/rinekri/karandash}"
+BASE="${KARANDASH_RELEASE_BASE:-https://github.com/rinekri/karandash/releases/download}"
 VERSION="${INPUT_VERSION:-latest}"
 
 if [ "$VERSION" = "latest" ]; then

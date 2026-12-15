@@ -222,5 +222,5 @@ yes = production ready
 ## Getting Help
 
 - Documentation: [docs home](../index.md)
-- Issues: [GitHub Issues](https://github.com/appKODE/karandash/issues)
-- Discussions: [GitHub Discussions](https://github.com/appKODE/karandash/discussions)
+- Issues: [GitHub Issues](https://github.com/rinekri/karandash/issues)
+- Discussions: [GitHub Discussions](https://github.com/rinekri/karandash/discussions)

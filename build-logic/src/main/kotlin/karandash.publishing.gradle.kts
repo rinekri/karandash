@@ -1,5 +1,5 @@
 // Maven Central publishing (com.vanniktech.maven.publish) for the plugin SDK and the modules it exposes.
-// Coordinates: ru.kode.karandash:<project name>:<version>; POM fields come from the pom* keys in gradle.properties.
+// Coordinates: com.rinekri.karandash:<project name>:<version>; POM fields come from the pom* keys in gradle.properties.
 //
 //   ./gradlew publishToMavenCentral   # needs mavenCentralUsername/mavenCentralPassword + signingInMemoryKey*
 //   ./gradlew publishToMavenLocal     # works unsigned: signing is configured only when signing keys are present
@@ -8,7 +8,7 @@ plugins {
     signing
 }
 
-group = "ru.kode.karandash"
+group = "com.rinekri.karandash"
 
 val hasSigningKey =
     providers.gradleProperty("signingInMemoryKey").isPresent ||

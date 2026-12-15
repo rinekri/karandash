@@ -129,13 +129,13 @@ class PluginTemplateGeneratorTest {
         assertTrue(generator.initGitRepository(Path(dir, "missing/nested")).isFailure)
     }
 
-    /** The SDK is published to Maven Central as ru.kode.karandash:sdk; the scaffold needs no token. */
+    /** The SDK is published to Maven Central as com.rinekri.karandash:sdk; the scaffold needs no token. */
     @Test
     fun `generated build resolves the SDK from Maven Central without a token`() {
         val dir = generate(ModuleType.RULE)
         val build = dir.text("build.gradle.kts")
         assertTrue(build.contains("mavenCentral()"), build)
-        assertTrue(build.contains("ru.kode.karandash:sdk:"), build)
+        assertTrue(build.contains("com.rinekri.karandash:sdk:"), build)
         listOf("Private-Token", "HttpHeaderCredentials").forEach { assertFalse(build.contains(it), build) }
         val readme = dir.text("README.md")
         assertTrue(readme.contains("Maven Central"), readme)

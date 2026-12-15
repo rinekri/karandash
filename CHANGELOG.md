@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-14
+
+### Changed
+
+- **Maven coordinates** — artifacts are now published as `com.rinekri.karandash:<module>` (was `ru.kode.karandash`) from [github.com/rinekri/karandash](https://github.com/rinekri/karandash). Plugin authors: replace `ru.kode.karandash:sdk` with `com.rinekri.karandash:sdk`. Kotlin packages (`io.karandash.*`) are unchanged.
+- **GitHub Action and plugin registry** now live at `rinekri/karandash` (`uses: rinekri/karandash@v1.0.2`).
+- **pomsky-kt** dependency moved to `com.rinekri.pomsky-kt` 0.19.1 (same code as 0.19.0).
+
 ## [1.0.1] - 2026-11-15
 
 - Fixed: the SDK is now published to Maven Central; 1.0.0 was released without it.

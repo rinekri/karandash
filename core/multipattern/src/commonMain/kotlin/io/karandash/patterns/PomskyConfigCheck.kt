@@ -6,13 +6,13 @@ import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonNull
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
-import ru.kode.pomskykt.Expr
-import ru.kode.pomskykt.analysis.ComplexityReport
-import ru.kode.pomskykt.analysis.ComplexityScorer
-import ru.kode.pomskykt.diagnose.Diagnostic
-import ru.kode.pomskykt.diagnose.Severity
-import ru.kode.pomskykt.options.CompileOptions
-import ru.kode.pomskykt.options.RegexFlavor
+import com.rinekri.pomskykt.Expr
+import com.rinekri.pomskykt.analysis.ComplexityReport
+import com.rinekri.pomskykt.analysis.ComplexityScorer
+import com.rinekri.pomskykt.diagnose.Diagnostic
+import com.rinekri.pomskykt.diagnose.Severity
+import com.rinekri.pomskykt.options.CompileOptions
+import com.rinekri.pomskykt.options.RegexFlavor
 
 /**
  * A problem in a `pomsky:` pattern of a config, found when the config itself is checked.

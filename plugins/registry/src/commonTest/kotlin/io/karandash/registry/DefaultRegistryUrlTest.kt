@@ -40,6 +40,6 @@ class DefaultRegistryUrlTest {
         }
 
     private companion object {
-        const val RAW_URL = "https://raw.githubusercontent.com/appKODE/karandash/main/tools/registry/registry.json"
+        const val RAW_URL = "https://raw.githubusercontent.com/rinekri/karandash/main/tools/registry/registry.json"
     }
 }

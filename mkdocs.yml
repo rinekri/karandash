@@ -2,8 +2,8 @@ site_name: Karandash
 site_description: The fastest, most extensible MR validation tool
 site_author: Karandash Team
 site_url: https://appkode.github.io/karandash/
-repo_url: https://github.com/appKODE/karandash
-repo_name: appKODE/karandash
+repo_url: https://github.com/rinekri/karandash
+repo_name: rinekri/karandash
 
 strict: true
 

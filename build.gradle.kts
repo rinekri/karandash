@@ -32,8 +32,8 @@ dependencyCheck {
 
 allprojects {
     // Kover 0.9.11+ rejects duplicate group:name identities; test-only integration projects share names with tier modules.
-    group = if (path.startsWith(":plugins:integration-tests:")) "ru.kode.karandash.integration-tests" else "ru.kode.karandash"
-    version = "1.0.1"
+    group = if (path.startsWith(":plugins:integration-tests:")) "com.rinekri.karandash.integration-tests" else "com.rinekri.karandash"
+    version = "1.0.2"
 
     repositories {
         mavenCentral()

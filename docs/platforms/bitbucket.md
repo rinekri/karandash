@@ -231,7 +231,7 @@ pipelines:
           name: Karandash Validation
           image: eclipse-temurin:17-jre
           script:
-            - wget -q https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+            - wget -q https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
             - ./karandash validate
 ```
 

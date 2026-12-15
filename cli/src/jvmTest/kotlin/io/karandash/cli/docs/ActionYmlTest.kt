@@ -20,8 +20,8 @@ class ActionYmlTest {
         listOf("PRIVATE-TOKEN", "packages/generic").forEach {
             assertFalse(install.contains(it), "action or install.sh still references '$it'")
         }
-        assertContains(install, "https://github.com/appKODE/karandash/releases/download")
-        assertContains(install, "https://api.github.com/repos/appKODE/karandash")
+        assertContains(install, "https://github.com/rinekri/karandash/releases/download")
+        assertContains(install, "https://api.github.com/repos/rinekri/karandash")
         assertContains(install, "karandash.jar")
         assertContains(install, "SHA256SUMS")
     }
@@ -89,7 +89,7 @@ class ActionYmlTest {
     @Test
     fun `github page states the runner requirements and validate checks jq`() {
         val page = DocsSupport.read("docs/platforms/github.md")
-        listOf("appKODE/karandash@v", "jq").forEach { assertContains(page, it) }
+        listOf("rinekri/karandash@v", "jq").forEach { assertContains(page, it) }
         listOf("PRIVATE-TOKEN", "read_api").forEach { assertFalse(page.contains(it), "github page still mentions '$it'") }
         assertContains(validate, "command -v jq")
     }

@@ -94,7 +94,7 @@ repositories {
 
 dependencies {
     // Plugin SDK
-    implementation("ru.kode.karandash:sdk:1.0.1")
+    implementation("com.rinekri.karandash:sdk:1.0.2")
 
     // Kotlin
     implementation("org.jetbrains.kotlin:kotlin-stdlib")
@@ -669,7 +669,7 @@ JAR location: `build/libs/commit-length-validator-plugin-1.0.0.jar`
 ### Building with Custom Version
 
 ```bash
-./gradlew build -Pversion=1.0.1
+./gradlew build -Pversion=1.0.2
 ```
 
 ## License

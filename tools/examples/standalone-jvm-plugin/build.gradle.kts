@@ -12,9 +12,9 @@ repositories {
 dependencies {
     // The karandash host provides the SDK (and kotlinx-serialization / coroutines) at runtime,
     // so the plugin JAR must not bundle it: compileOnly, not implementation.
-    compileOnly("ru.kode.karandash:sdk")
+    compileOnly("com.rinekri.karandash:sdk")
 
-    testImplementation("ru.kode.karandash:sdk")
+    testImplementation("com.rinekri.karandash:sdk")
     testImplementation(kotlin("test"))
     testImplementation(libs.kotlinx.coroutines.test)
 }

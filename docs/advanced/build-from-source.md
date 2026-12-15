@@ -33,7 +33,7 @@ Clone and build the entire project:
 
 ```bash
 # Clone repository
-git clone https://github.com/appKODE/karandash.git
+git clone https://github.com/rinekri/karandash.git
 cd karandash
 
 # Build all targets (JVM + tests)
@@ -783,4 +783,4 @@ Then test manually:
 - [Kotlin Multiplatform Documentation](https://kotlinlang.org/docs/multiplatform.html)
 - [Kotlin Native Documentation](https://kotlinlang.org/docs/native-overview.html)
 - [Kotlin/Native Documentation](https://kotlinlang.org/docs/native-overview.html)
-- [Project Repository](https://github.com/appKODE/karandash)
+- [Project Repository](https://github.com/rinekri/karandash)

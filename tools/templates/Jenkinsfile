@@ -14,7 +14,7 @@ pipeline {
         stage('Download Karandash') {
             steps {
                 sh '''
-                    wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+                    wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
                 '''
             }
         }

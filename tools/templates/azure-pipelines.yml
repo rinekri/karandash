@@ -17,7 +17,7 @@ steps:
     jdkSourceOption: 'PreInstalled'
 
 - script: |
-    wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+    wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
   displayName: 'Download Karandash'
 
 - script: |

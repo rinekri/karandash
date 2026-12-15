@@ -1014,9 +1014,9 @@ validate_mr:
 If you can't resolve your issue:
 
 1. Check this troubleshooting guide first
-2. Search [GitHub Issues](https://github.com/appKODE/karandash/issues)
+2. Search [GitHub Issues](https://github.com/rinekri/karandash/issues)
 3. Check [Documentation](../index.md)
-4. Open a [New Issue](https://github.com/appKODE/karandash/issues/new) with:
+4. Open a [New Issue](https://github.com/rinekri/karandash/issues/new) with:
    - Karandash version: `karandash --version`
    - OS and platform: `uname -a`
    - Configuration file (sanitized)

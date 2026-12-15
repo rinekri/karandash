@@ -225,7 +225,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run Karandash
         run: |
-          wget -q https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+          wget -q https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
           ./karandash validate \
             --platform gitea \
             --project "${{ github.repository }}" \

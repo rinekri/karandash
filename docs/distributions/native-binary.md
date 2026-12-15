@@ -23,14 +23,14 @@ The native binary is the **primary distribution target**. It is compiled ahead-o
 
 ## Downloading
 
-Download the pre-built binary for your platform from the [releases page](https://github.com/appKODE/karandash/releases).
+Download the pre-built binary for your platform from the [releases page](https://github.com/rinekri/karandash/releases).
 
 Each release also ships `SHA256SUMS`; verify a download with `grep ' karandash-linux-x64$' SHA256SUMS | sha256sum -c -` (use `shasum -a 256 -c` on macOS).
 
 ### macOS ARM64 (Apple Silicon)
 
 ```bash
-curl -L https://github.com/appKODE/karandash/releases/latest/download/karandash-macos-arm64 \
+curl -L https://github.com/rinekri/karandash/releases/latest/download/karandash-macos-arm64 \
   -o karandash
 chmod +x karandash
 sudo mv karandash /usr/local/bin/
@@ -40,7 +40,7 @@ karandash --version
 ### macOS x64 (Intel)
 
 ```bash
-curl -L https://github.com/appKODE/karandash/releases/latest/download/karandash-macos-x64 \
+curl -L https://github.com/rinekri/karandash/releases/latest/download/karandash-macos-x64 \
   -o karandash
 chmod +x karandash
 sudo mv karandash /usr/local/bin/
@@ -50,7 +50,7 @@ karandash --version
 ### Linux x64
 
 ```bash
-curl -L https://github.com/appKODE/karandash/releases/latest/download/karandash-linux-x64 \
+curl -L https://github.com/rinekri/karandash/releases/latest/download/karandash-linux-x64 \
   -o karandash
 chmod +x karandash
 sudo mv karandash /usr/local/bin/
@@ -164,7 +164,7 @@ jobs:
 
       - name: Download Karandash
         run: |
-          curl -L https://github.com/appKODE/karandash/releases/latest/download/karandash-linux-x64 \
+          curl -L https://github.com/rinekri/karandash/releases/latest/download/karandash-linux-x64 \
             -o karandash
           chmod +x karandash
 
@@ -180,7 +180,7 @@ jobs:
 validate:mr:
   stage: test
   script:
-    - curl -L https://github.com/appKODE/karandash/releases/latest/download/karandash-linux-x64
+    - curl -L https://github.com/rinekri/karandash/releases/latest/download/karandash-linux-x64
         -o karandash
     - chmod +x karandash
     - ./karandash validate

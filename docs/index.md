@@ -66,5 +66,5 @@ karandash validate
 
 ## Support
 
-- [GitHub Issues](https://github.com/appKODE/karandash/issues)
-- [Discussions](https://github.com/appKODE/karandash/discussions)
+- [GitHub Issues](https://github.com/rinekri/karandash/issues)
+- [Discussions](https://github.com/rinekri/karandash/discussions)

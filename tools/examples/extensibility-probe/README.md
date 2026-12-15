@@ -28,7 +28,7 @@ package, update the probe import in the same change - that is the only probe edi
 ## How it is built
 
 - `settings.gradle.kts` makes this a **standalone build** (not in the root `settings.gradle.kts`). It resolves
-  `ru.kode.karandash:sdk` from `<root>/build/probe-repo` and reuses the root version catalog.
+  `com.rinekri.karandash:sdk` from `<root>/build/probe-repo` and reuses the root version catalog.
 - `tools/ci/extensibility-publish.init.gradle.kts` publishes `:plugins:sdk` and its project-dependency closure
   (`core:api`, `logger`, `models`, `conditions`, `multipattern`, `common`, …) to that repo, signing disabled.
 - Each item is its own Gradle source set, so `compileRuleKotlin`, `compileAnalyzerKotlin`, … fail independently.

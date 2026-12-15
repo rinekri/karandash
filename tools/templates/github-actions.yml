@@ -20,7 +20,7 @@ jobs:
           fetch-depth: 0  # Fetch full history for better diff analysis
 
       - name: Run Karandash validation
-        uses: appKODE/karandash@v1.0.0
+        uses: rinekri/karandash@v1.0.0
         with:
           sarif: 'true'
           comment: 'true'
@@ -44,7 +44,7 @@ jobs:
 # Example with custom configuration:
 #
 #   - name: Run Karandash validation
-#     uses: appKODE/karandash@v1.0.0
+#     uses: rinekri/karandash@v1.0.0
 #     with:
 #       version: 'v1.2.0'
 #       config-path: '.karandash/custom-rules.yml'
@@ -66,8 +66,8 @@ jobs:
 #
 #   - name: Download Karandash JAR
 #     run: |
-#       VERSION=$(curl -sL https://api.github.com/repos/appKODE/karandash/releases/latest | grep '"tag_name"' | sed -E 's/.*"([^"]+)".*/\1/')
-#       curl -sLf -o karandash.jar "https://github.com/appKODE/karandash/releases/download/${VERSION}/karandash.jar"
+#       VERSION=$(curl -sL https://api.github.com/repos/rinekri/karandash/releases/latest | grep '"tag_name"' | sed -E 's/.*"([^"]+)".*/\1/')
+#       curl -sLf -o karandash.jar "https://github.com/rinekri/karandash/releases/download/${VERSION}/karandash.jar"
 #
 #   - name: Run validation
 #     run: |

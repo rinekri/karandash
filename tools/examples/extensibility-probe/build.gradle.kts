@@ -24,7 +24,7 @@ val probeItems = listOf("baseline", "rule", "analyzer", "output", "config")
 probeItems.forEach { item ->
     val sourceSet = sourceSets.create(item)
     dependencies {
-        add(sourceSet.implementationConfigurationName, "ru.kode.karandash:sdk:$karandashVersion")
+        add(sourceSet.implementationConfigurationName, "com.rinekri.karandash:sdk:$karandashVersion")
         add(sourceSet.implementationConfigurationName, libs.kotlinx.serialization.json)
         add(sourceSet.implementationConfigurationName, libs.kotlinx.coroutines.core)
     }

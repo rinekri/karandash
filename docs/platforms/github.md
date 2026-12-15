@@ -274,7 +274,7 @@ jobs:
       security-events: write
     steps:
       - uses: actions/checkout@v4
-      - uses: appKODE/karandash@v1.0.1
+      - uses: rinekri/karandash@v1.0.2
         with:
           comment: 'true'
           sarif: 'true'
@@ -287,7 +287,7 @@ jobs:
 | Input | Default | Description |
 |-------|---------|-------------|
 | `token` | `github.token` | Token the CLI reads the pull request with (exported as `GITHUB_TOKEN`) |
-| `version` | `latest` | Release tag to download from [GitHub Releases](https://github.com/appKODE/karandash/releases), e.g. `v1.0.0` |
+| `version` | `latest` | Release tag to download from [GitHub Releases](https://github.com/rinekri/karandash/releases), e.g. `v1.0.0` |
 | `config` | (auto-discover) | Path to config file (`config-path` is accepted as an alias) |
 | `format` | `console` | Output format printed to the log: console, json, sarif, rdjsonl, rdjson |
 | `sarif` | `false` | Write `karandash-results.sarif` and upload it to Code Scanning |
@@ -317,7 +317,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: docker://rinekri/karandash:v1.0.1
+      - uses: docker://rinekri/karandash:v1.0.2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -458,7 +458,7 @@ Or for Docker:
 ```bash
 docker run -v /path/to/ca-cert.pem:/usr/local/share/ca-certificates/ca.crt \
   -e GITHUB_TOKEN=$GITHUB_TOKEN \
-  rinekri/karandash:v1.0.1 karandash validate
+  rinekri/karandash:v1.0.2 karandash validate
 ```
 
 ---
@@ -568,7 +568,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: docker://rinekri/karandash:v1.0.1
+      - uses: docker://rinekri/karandash:v1.0.2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -595,7 +595,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: appKODE/karandash@v1.0.1
+      - uses: rinekri/karandash@v1.0.2
         with:
           comment: 'true'
           sarif: 'true'

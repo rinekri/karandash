@@ -257,7 +257,7 @@ object PluginTemplates {
 
         repositories {
             mavenLocal()
-            // Tag releases publish the plugin SDK (ru.kode.karandash:sdk) to Maven Central.
+            // Tag releases publish the plugin SDK (com.rinekri.karandash:sdk) to Maven Central.
             mavenCentral()
         }
 
@@ -269,10 +269,10 @@ object PluginTemplates {
                 commonMain.dependencies {
                     // The karandash host provides the SDK (and kotlinx-serialization / coroutines) at runtime,
                     // so the plugin JAR must not bundle it: compileOnly, not implementation.
-                    compileOnly("ru.kode.karandash:sdk:{{SDK_VERSION}}")
+                    compileOnly("com.rinekri.karandash:sdk:{{SDK_VERSION}}")
                 }
                 commonTest.dependencies {
-                    implementation("ru.kode.karandash:sdk:{{SDK_VERSION}}")
+                    implementation("com.rinekri.karandash:sdk:{{SDK_VERSION}}")
                     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:{{COROUTINES_VERSION}}")
                     implementation(kotlin("test"))
                 }
@@ -303,7 +303,7 @@ object PluginTemplates {
         ## Building
 
         Requires JDK 17+ and Gradle {{GRADLE_VERSION}}. The Karandash plugin SDK {{SDK_VERSION}}
-        (`ru.kode.karandash:sdk`) comes from Maven Central, which every `vX.Y.Z` release publishes to.
+        (`com.rinekri.karandash:sdk`) comes from Maven Central, which every `vX.Y.Z` release publishes to.
         A local SDK build (`publishSdkToMavenLocal` in the karandash repository) is picked up first.
 
         ```bash

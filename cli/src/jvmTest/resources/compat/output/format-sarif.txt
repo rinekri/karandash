@@ -8,7 +8,7 @@ exit=1
                 "driver": {
                     "name": "karandash",
                     "version": "<version>",
-                    "informationUri": "https://github.com/appKODE/karandash",
+                    "informationUri": "https://github.com/rinekri/karandash",
                     "rules": [
                         {
                             "id": "labels",

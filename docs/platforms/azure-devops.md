@@ -214,7 +214,7 @@ steps:
       jdkSourceOption: 'PreInstalled'
 
   - script: |
-      wget -q https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+      wget -q https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
       ./karandash validate
     displayName: 'Karandash Validation'
     env:
@@ -420,7 +420,7 @@ stages:
               jdkArchitectureOption: 'x64'
               jdkSourceOption: 'PreInstalled'
           - script: |
-              wget -q https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+              wget -q https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
               ./karandash validate --format json --output results.json
             displayName: 'Run Karandash'
             env:

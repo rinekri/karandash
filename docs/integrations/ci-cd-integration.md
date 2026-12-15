@@ -66,7 +66,7 @@ Use the official Karandash GitHub Action for the simplest setup.
              fetch-depth: 0
 
          - name: Run Karandash validation
-           uses: appKODE/karandash@v1.0.1
+           uses: rinekri/karandash@v1.0.2
            with:
              sarif: 'true'
              comment: 'true'
@@ -122,9 +122,9 @@ jobs:
           fetch-depth: 0
 
       - name: Run Karandash validation
-        uses: appKODE/karandash@v1.0.1
+        uses: rinekri/karandash@v1.0.2
         with:
-          version: 'v1.0.1'  # Pin to specific version
+          version: 'v1.0.2'  # Pin to specific version
           config-path: '.karandash/strict-rules.yml'
           format: 'sarif'
           sarif: 'true'
@@ -144,7 +144,7 @@ The action provides these outputs for use in subsequent steps:
 steps:
   - name: Run Karandash validation
     id: validate
-    uses: appKODE/karandash@v1.0.1
+    uses: rinekri/karandash@v1.0.2
     with:
       comment: 'true'
 
@@ -186,8 +186,8 @@ jobs:
 
       - name: Download Karandash
         run: |
-          VERSION=$(curl -sL https://api.github.com/repos/appKODE/karandash/releases/latest | grep '"tag_name"' | sed -E 's/.*"([^"]+)".*/\1/')
-          curl -sLf -o karandash.jar "https://github.com/appKODE/karandash/releases/download/${VERSION}/karandash.jar"
+          VERSION=$(curl -sL https://api.github.com/repos/rinekri/karandash/releases/latest | grep '"tag_name"' | sed -E 's/.*"([^"]+)".*/\1/')
+          curl -sLf -o karandash.jar "https://github.com/rinekri/karandash/releases/download/${VERSION}/karandash.jar"
 
       - name: Run validation
         run: |
@@ -236,7 +236,7 @@ Integrate Karandash into GitLab pipelines with SAST integration.
    karandash-validate:
      stage: test
      image:
-       name: rinekri/karandash:v1.0.1      # native binary; rinekri/karandash:v1.0.1-jvm for the JVM build
+       name: rinekri/karandash:v1.0.2      # native binary; rinekri/karandash:v1.0.2-jvm for the JVM build
        pull_policy: if-not-present
 
      rules:
@@ -254,11 +254,11 @@ Integrate Karandash into GitLab pipelines with SAST integration.
 #### Option 1b: Reusable Template
 
 Include the template straight from GitHub at a release tag; its inputs cover the config path, output format,
-stage and image (default `rinekri/karandash:v1.0.1`):
+stage and image (default `rinekri/karandash:v1.0.2`):
 
 ```yaml
 include:
-  - remote: 'https://raw.githubusercontent.com/appKODE/karandash/v1.0.1/.gitlab/templates/validate.yml'
+  - remote: 'https://raw.githubusercontent.com/rinekri/karandash/v1.0.2/.gitlab/templates/validate.yml'
     inputs:
       config_path: '.karandash/config.yaml'
       format: 'sarif'
@@ -276,7 +276,7 @@ include:
        - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
 
      script:
-       - wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+       - wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
        - java -jar karandash.jar validate --format sarif --output gl-sast-report.json
 
      artifacts:
@@ -315,7 +315,7 @@ karandash-validate:
 
   before_script:
     # Download karandash JAR
-    - wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+    - wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
 
   script:
     - ./karandash validate --format sarif --output gl-sast-report.json
@@ -360,7 +360,7 @@ karandash-validate:
   before_script:
     - |
       if [ ! -f karandash.jar ]; then
-        wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+        wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
       fi
 
   script:
@@ -426,7 +426,7 @@ Integrate Karandash into CircleCI workflows.
          - run:
              name: Download Karandash
              command: |
-               wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+               wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
          - run:
              name: Run Validation
              command: |
@@ -478,7 +478,7 @@ jobs:
       - run:
           name: Download Karandash
           command: |
-            wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+            wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
       - run:
           name: Run Validation
           command: |
@@ -520,7 +520,7 @@ karandash-validate:
         name: Download Karandash
         command: |
           if [ ! -f karandash.jar ]; then
-            wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+            wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
           fi
     - save_cache:
         key: karandash-v1-{{ .Environment.CIRCLE_SHA1 }}
@@ -582,7 +582,7 @@ Integrate Karandash into Jenkins declarative pipelines.
            stage('Download Karandash') {
                steps {
                    sh '''
-                       wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+                       wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
                    '''
                }
            }
@@ -634,7 +634,7 @@ pipeline {
         stage('Setup') {
             steps {
                 sh '''
-                    wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+                    wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
                 '''
             }
         }
@@ -790,7 +790,7 @@ Integrate Karandash into Azure Pipelines.
        jdkSourceOption: 'PreInstalled'
 
    - script: |
-       wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+       wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
      displayName: 'Download Karandash'
 
    - script: |
@@ -850,12 +850,12 @@ steps:
       versionSpec: '17'
 
   - script: |
-      wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+      wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
     displayName: 'Download Karandash'
     condition: ne(variables['Agent.OS'], 'Windows_NT')
 
   - powershell: |
-      Invoke-WebRequest -Uri "https://github.com/appKODE/karandash/releases/latest/download/karandash.jar" -OutFile "karandash.jar"
+      Invoke-WebRequest -Uri "https://github.com/rinekri/karandash/releases/latest/download/karandash.jar" -OutFile "karandash.jar"
     displayName: 'Download Karandash (Windows)'
     condition: eq(variables['Agent.OS'], 'Windows_NT')
 
@@ -892,7 +892,7 @@ steps:
 
   - script: |
       if [ "$(CACHE_RESTORED)" != "true" ]; then
-        wget https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+        wget https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
       fi
     displayName: 'Download Karandash (if not cached)'
 
@@ -1050,7 +1050,7 @@ Results appear in Security > Code scanning tab:
 
 ```yaml
 - name: Run Karandash validation
-  uses: appKODE/karandash@v1.0.1
+  uses: rinekri/karandash@v1.0.2
   with:
     sarif: 'true'
 
@@ -1151,7 +1151,7 @@ Enable in action configuration:
 
 ```yaml
 - name: Run Karandash validation
-  uses: appKODE/karandash@v1.0.1
+  uses: rinekri/karandash@v1.0.2
   with:
     comment: 'true'
 ```
@@ -1168,7 +1168,7 @@ Use `actions/github-script` for custom comments:
 ```yaml
 - name: Get validation results
   id: validate
-  uses: appKODE/karandash@v1.0.1
+  uses: rinekri/karandash@v1.0.2
   with:
     sarif: 'true'
 
@@ -1268,13 +1268,13 @@ java -version  # Should show 17 or later
 
 1. **Check URL is correct**:
    ```bash
-   curl -I https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+   curl -I https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
    ```
 
 2. **Use specific version**:
    ```bash
    # Instead of 'latest', use explicit version
-   wget https://github.com/appKODE/karandash/releases/download/v1.0.1/karandash.jar
+   wget https://github.com/rinekri/karandash/releases/download/v1.0.2/karandash.jar
    ```
 
 3. **Check network access**:
@@ -1426,7 +1426,7 @@ export KARANDASH_LOG_LEVEL=DEBUG
 jq . karandash-results.sarif | head -20
 
 # Test download URL
-curl -I https://github.com/appKODE/karandash/releases/latest/download/karandash.jar
+curl -I https://github.com/rinekri/karandash/releases/latest/download/karandash.jar
 
 # Verify Java version
 java -version
@@ -1442,7 +1442,7 @@ If issues persist:
 1. **Check logs**: Full pipeline/workflow logs in CI/CD UI
 2. **Enable debug mode**: Add `--debug` flag to Karandash
 3. **Verify configuration**: Test locally with same config
-4. **Report issue**: File issue at [GitHub Issues](https://github.com/appKODE/karandash/issues)
+4. **Report issue**: File issue at [GitHub Issues](https://github.com/rinekri/karandash/issues)
    - Include platform, version, configuration
    - Attach sanitized logs
 
